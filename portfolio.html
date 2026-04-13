@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>portoliso por favor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+
+        }
+
+               .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+        }
+
+        .image-container {
+            position: relative;
+            width: 100%;
+            height: 180px;
+            overflow: hidden;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .gif {
+            opacity: 0;
+        }
+
+        .card:hover .gif {
+            opacity: 1;
+        }
+
+        .card:hover .static {
+            opacity: 0;
+        }
+
+        .content {
+            padding: 15px;
+        }
+
+
+    </style>
+</head>
+
+<body>
+
+
+<div class="container">
+
+    <div class="card">
+        <div class="image-container">
+            <img src="act.png" class="static">
+            <img src="act.gif" class="gif">
+        </div>
+        <div class="content">
+          
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="image-container">
+            <img src="animacja.png" class="static">
+            <img src="animacja.gif" class="gif">
+        </div>
+        <div class="content">
+    
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="image-container">
+            <img src="png2.png" class="static">
+            <img src="gif2.gif" class="gif">
+        </div>
+        <div class="content">
+          
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="image-container">
+            <img src="heartbeat.png" class="static">
+            <img src="heartbeat.gif" class="gif">
+        </div>
+        <div class="content">
+           
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="image-container">
+            <img src="overcome.png" class="static">
+            <img src="overcome.gif" class="gif">
+        </div>
+        <div class="content">
+            
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="image-container">
+            <img src="papryka.png" class="static">
+            <img src="papryka.gif" class="gif">
+        </div>
+        <div class="content">
+            
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
